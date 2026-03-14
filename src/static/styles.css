@@ -142,3 +142,21 @@ footer {
   padding: 20px;
   color: #666;
 }
+
+.participants-list {
+  margin: 0.25rem 0 0;
+  padding-left: 1rem;
+  color: #333;
+  font-size: 0.9rem;
+}
+.participants-list li {
+  margin-bottom: 0.1rem;
+}
+
+.activity-card {
+  border-radius: 10px;
+  background: #fff;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+  padding: 1rem;
+  margin-bottom: 0.8rem;
+}
